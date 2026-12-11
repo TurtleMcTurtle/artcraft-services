@@ -44,7 +44,7 @@
     "react-helmet": "^6.1.0",
     "react-hot-toast": "^2.5.2",
     "react-resizable-panels": "^2.1.7",
-    "react-router-dom": "6.29.0",
+    "react-router-dom": "6.30.0",
     "react-spring": "^10.0.1",
     "react-window": "^2.2.7",
     "soundtouchjs": "^0.3.0",
